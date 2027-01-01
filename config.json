@@ -1,0 +1,37 @@
+{
+  "user": "siddhayearnav",
+  "name": "Arnav Siddhaye",
+  "hidden": [
+    "siddhayearnav"
+  ],
+  "authors": [
+    "siddhayearnav",
+    "arnav",
+    "Claude"
+  ],
+  "done": [
+    "shopping-behaviour-eda"
+  ],
+  "projects": {
+    "livinginpotheri": {
+      "title": "Flat or Hostel",
+      "blurb": "which shows students what a year near campus really costs"
+    },
+    "Emerus": {
+      "title": "Emerus",
+      "blurb": "a private assistant that lives entirely on your own PC"
+    },
+    "EdVance": {
+      "title": "EdVance",
+      "blurb": "which checks education loan documents"
+    },
+    "multimodal-framework": {
+      "title": "Multimodal Framework",
+      "blurb": "a model that reads images and text together",
+      "note": "being rebuilt"
+    },
+    "shopping-behaviour-eda": {
+      "title": "Shopping EDA"
+    }
+  }
+}
