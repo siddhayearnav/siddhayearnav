@@ -1,1 +1,25 @@
-<a href="https://github.com/siddhayearnav"><img src="crawl.svg" width="100%" align="top" alt="The repositories are busy. ARNAV SIDDHAYE has sent 215 commits into the void in 30 days, most of them on purpose. The newest mission is MMDATAINTEGRATIONFRAMEWORK. Meanwhile, work continues on EMERUS, a private assistant that lives entirely on your own PC, and FLAT OR HOSTEL, which shows students what a year near campus really costs. One mission is complete. Somewhere, a terminal is open, and the next push is coming...."></a><a href="https://github.com/siddhayearnav"><img src="console/header.svg" width="100%" align="top" alt="Imperial surveillance: 215 commits in 30 days"></a><a href="https://github.com/siddhayearnav"><img src="console/radar.svg" width="100%" align="top" alt="Radar of recent work, with the latest commits"></a><a href="https://github.com/siddhayearnav"><img src="console/active.svg" width="100%" align="top" alt="Active missions"></a><a href="https://github.com/siddhayearnav/mmdataintegrationframework"><img src="console/repo-mmdataintegrationframework.svg" width="50%" align="top" alt="mmdataintegrationframework: Last signal yesterday"></a><a href="https://github.com/siddhayearnav/Emerus"><img src="console/repo-emerus.svg" width="50%" align="top" alt="Emerus: Last signal yesterday"></a><a href="https://github.com/siddhayearnav/livinginpotheri"><img src="console/repo-livinginpotheri.svg" width="50%" align="top" alt="Flat or Hostel: Last signal 3 days ago"></a><a href="https://github.com/siddhayearnav/EdVance"><img src="console/repo-edvance.svg" width="50%" align="top" alt="EdVance: Last signal 6 days ago"></a><a href="https://github.com/siddhayearnav/multimodal-framework"><img src="console/repo-multimodal-framework.svg" width="50%" align="top" alt="Multimodal Framework: Last signal 9 months ago, being rebuilt"></a><a href="https://github.com/siddhayearnav"><img src="console/vent-active.svg" width="50%" align="top" alt=""></a><a href="https://github.com/siddhayearnav"><img src="console/accomplished.svg" width="100%" align="top" alt="Accomplished"></a><a href="https://github.com/siddhayearnav/shopping-behaviour-eda"><img src="console/repo-shopping-behaviour-eda.svg" width="50%" align="top" alt="Shopping EDA: Finished, last commit Nov 2025"></a><a href="https://github.com/siddhayearnav"><img src="console/vent-done.svg" width="50%" align="top" alt=""></a>
+# Arnav Siddhaye
+
+Computer science student at SRM Institute of Science and Technology, working on machine learning and data projects. Open to internships and research.
+
+## What I'm working on
+
+**[Multi-Modal Data Integration Framework](https://github.com/siddhayearnav/mmdataintegrationframework)**<br>
+A neural network that combines different kinds of data, tested on film reviews, sleep recordings and film genres. Research paper in progress.
+
+**[Flat or Hostel](https://github.com/siddhayearnav/livinginpotheri)**<br>
+Shows students what a year of housing near campus really costs, with rent, food, bills and travel included. [Live site](https://flatorhostel.vercel.app)
+
+**[EdVance](https://github.com/siddhayearnav/EdVance)**<br>
+Reads education loan documents, cross-checks them and flags problems for a person to review.
+
+**[Emerus](https://github.com/siddhayearnav/Emerus)**<br>
+A Windows voice assistant for reminders, music and files that runs on your own PC. [Website](https://heyemerus.vercel.app)
+
+## Tools
+
+Python, SQL, Java, TypeScript, PyTorch, FastAPI, PostgreSQL, Docker
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/arnavsiddhaye) | [siddhayearnav@gmail.com](mailto:siddhayearnav@gmail.com)
